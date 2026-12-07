@@ -9,7 +9,7 @@
  <p>
 <img width="35%" align="right" alt="Github" src="https://user-images.githubusercontent.com/48678280/88862734-4903af80-d201-11ea-968b-9c939d88a37c.gif" />
 
-I'm a 23-year-old AI data engineer who likes writing code, solving problems, automating things, and building software.
+I'm a 25-year-old AI data engineer who likes writing code, solving problems, automating things, and building software.
 - 🎓 Graduated in Computer Science from St Joseph's University, Brooklyn, NY (May 2026).
 - 💼 Looking for full-time roles in software engineering, AI/ML, or cloud.
 - 🚀 Recently built ClassRec: live lecture transcription, running on AWS with Docker. ([classrec.com](https://classrec.com) · [overview](https://github.com/codereyinish/ClassRec-showcase))
